@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <strong>MyPortfolio</strong>
+    <div>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <h1>Hi, I'm <span>Your Name</span></h1>
+    <p>Frontend Developer | HTML • CSS • JavaScript | UI/UX Enthusiast</p>
+
+    <div class="theme-controls">
+      <button onclick="setTheme('light')">☀️</button>
+      <button onclick="setTheme('dark')">🌙</button>
+      <button onclick="setTheme('blue')">🌊</button>
+      <input type="color" id="colorPicker">
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+      <p>
+        I am a passionate frontend developer with over 3 years of experience in building responsive, interactive, and user-friendly websites.
+        I specialize in modern web technologies and enjoy creating digital experiences that engage users.
+      </p>
+      <h3>Skills:</h3>
+      <ul>
+        <li>HTML5, CSS3, JavaScript (ES6+)</li>
+        <li>Responsive Web Design & Flexbox/Grid</li>
+        <li>Frontend Frameworks: React.js (optional)</li>
+        <li>UI/UX Design Principles</li>
+        <li>Version Control (Git/GitHub)</li>
+      </ul>
+      <h3>Experience:</h3>
+      <p>
+        - Developed multiple personal and freelance projects, including e-commerce sites, dashboards, and interactive web apps.<br>
+        - Collaborated with designers and backend developers to deliver high-quality websites.
+      </p>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Theme Switcher</h3>
+        <p>Dynamic themes with animations, light/dark/blue options, and custom colors. Built with HTML, CSS, JavaScript.</p>
+      </div>
+      <div class="card">
+        <h3>To-Do App</h3>
+        <p>Task management app with add, delete, complete features, persistent storage using localStorage, clean UI and animations.</p>
+      </div>
+      <div class="card">
+        <h3>Weather App</h3>
+        <p>Live weather forecast with API integration. Search by city and see detailed weather information.</p>
+      </div>
+      <div class="card">
+        <h3>Portfolio Website</h3>
+        <p>Modern responsive personal portfolio with interactive sections, scroll animations, theme switcher, and custom color picker.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+      <p>If you'd like to work together, feel free to reach out!</p>
+      <p>Email: yourname@email.com</p>
+      <p>GitHub: github.com/yourname</p>
+      <p>LinkedIn: linkedin.com/in/yourname</p>
+      <p>Twitter: twitter.com/yourname</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Your Name
+  </footer>
+  <script src="main.js"></script>
+
+</body>
+</html>
